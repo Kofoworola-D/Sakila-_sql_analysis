@@ -23,7 +23,7 @@ This project demonstrates my SQL skills by analyzing the Sakila database. The go
 - `sakila practice.sql` – Contains the SQL queries used for the analysis.
 
 ## About Me
-I am an aspiring Data Analyst with experience in SQL, Python, and Power BI. I enjoy using data to solve business problems and continuously improve my analytical skills.
+I am an aspiring Data Analyst with experience in SQL, Python, and Power BI. I enjoy using data to solve business problems and continuously improve my analytical skills. I am currently pursuing an MBA while building practical data analytics projects to strengthen my technical and business problem-solving skills.
 
 ## Contact
 Feel free to connect with me on LinkedIn or explore my GitHub profile for more projects,https://www.linkedin.com/in/salau-kofoworola-89433339a.
