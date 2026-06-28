@@ -27,3 +27,13 @@ I am an aspiring Data Analyst with experience in SQL, Python, and Power BI. I en
 
 ## Contact
 Feel free to connect with me on LinkedIn or explore my GitHub profile for more projects,https://www.linkedin.com/in/salau-kofoworola-89433339a.
+## Project Screenshots
+
+### Top Customers by Total Spending
+![Top Customers](screenshots/top_customers_by_spending.png)
+
+### Revenue by Store
+![Revenue by Store](screenshots/revenue_by_store.png)
+
+### Films by Category
+![Films by Category](screenshots/films_by_category.png)
