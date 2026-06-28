@@ -26,4 +26,4 @@ This project demonstrates my SQL skills by analyzing the Sakila database. The go
 I am an aspiring Data Analyst with experience in SQL, Python, and Power BI. I enjoy using data to solve business problems and continuously improve my analytical skills.
 
 ## Contact
-Feel free to connect with me on LinkedIn or explore my GitHub profile for more projects.
+Feel free to connect with me on LinkedIn or explore my GitHub profile for more projects,https://www.linkedin.com/in/salau-kofoworola-89433339a.
